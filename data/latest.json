@@ -1,9 +1,9 @@
 {
-  "archive_45d_count": 13860,
+  "archive_45d_count": 13781,
   "baseline_only": false,
   "channels": {
     "greekslivenews2": {
-      "age_minutes": 644.1,
+      "age_minutes": 972.9,
       "latest_url": "https://t.me/greekslivenews2/22222",
       "latest_utc": "2026-12-18T18:48:52+00:00",
       "methods": {
@@ -25,9 +25,9 @@
       "state": "recent_post_verified"
     },
     "laevitas": {
-      "age_minutes": 9.0,
-      "latest_url": "https://t.me/laevitas/607892",
-      "latest_utc": "2026-12-19T05:23:57+00:00",
+      "age_minutes": 22.6,
+      "latest_url": "https://t.me/laevitas/607925",
+      "latest_utc": "2026-12-19T10:39:10+00:00",
       "methods": {
         "public_html": {
           "ok": true,
@@ -51,420 +51,376 @@
       "state": "recent_post_verified"
     }
   },
-  "checked_at_utc": "2026-12-19T05:32:57.741751+00:00",
+  "checked_at_utc": "2026-12-19T11:01:48.522480+00:00",
   "data_source": "public Telegram pages and RSSHub; NOT official Greeks.live Data Lab",
-  "new_post_count": 37,
+  "new_post_count": 33,
   "new_posts": [
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607856",
-      "post_id": 607856,
+      "key": "laevitas/607893",
+      "post_id": 607893,
       "source": "public_html",
-      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 00:19:43 UTC\n🟢\nBUY 0.5 BTC\n·\n45,000 Put · 25 Dec 26\n@ $1,220 · IV 140.87%\nBid $1,010 · Ask $2,800 · inside spread\n∆OI: 6.79 → 6.79\nCost:\n$610.00 ·\nNotional:\n$22,871.30\nSpot:\n$45,742.60\nMax profit:\n$21.89K ·\nMax loss:\n$610.00\nExpiry breakeven:\n$43,780.00 (-4.3%)\nExpiry P&L:\nMove        Spot       P&L\nFlat   $45,742.6  -$610.00\n-1.6%     $45,000  -$610.00\n-4.3%     $43,780     $0.00\n-5%  $43,455.47  +$162.27\n-10%  $41,168.34   +$1.31K\nGreeks:\nΔ -0.21 BTC · Γ +2.31e-05 BTC/$\nVega +$11.81/vol pt · Theta -$131.64/day\nID:\n4198907110425604096",
-      "url": "https://t.me/laevitas/607856",
-      "utc": "2026-12-19T00:34:53+00:00"
+      "text": "SHORT CALL\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 05:20:15 UTC\n🔴\nSELL 0.87 BTC\n·\n47,500 Call · 19 Dec 26\n@ $14.0739 · IV 56.64%\nBid $23.4565 · Ask $28.1478 · below bid\n∆OI: 178.63 → 178.63\nCredit:\n$12.24 ·\nNotional:\n$40,814.31\nSpot:\n$46,913.00\nMax profit:\n$12.24 ·\nMax loss:\nunbounded\nExpiry breakeven:\n$47,514.07 (+1.3%)\nExpiry P&L:\nMove        Spot      P&L\n+10%   $51,604.3  -$3.56K\n+5%  $49,258.65  -$1.52K\n+1.3%  $47,514.07    $0.00\n+1.3%     $47,500  +$12.24\nFlat     $46,913  +$12.24\nGreeks:\nΔ -0.0912 BTC · Γ -0.000341 BTC/$\nVega -$1.29/vol pt · Theta +$329.98/day\nID:\n4199512166694891520",
+      "url": "https://t.me/laevitas/607893",
+      "utc": "2026-12-19T05:35:25+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607857",
-      "post_id": 607857,
+      "key": "laevitas/607894",
+      "post_id": 607894,
       "source": "public_html",
-      "text": "BULL PUT SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 00:36:47 UTC\n🔴\nSELL 6 BTC\n·\n45,500 Put · 20 Dec 26\n@ $198.115 · IV 41.50%\nBid $188.9 · Ask $193.507 · above ask\n∆OI: 57.96 → 57.96\n🟢\nBUY 6 BTC\n·\n45,000 Put · 20 Dec 26\n@ $119.79 · IV 45.66%\nBid $110.576 · Ask $115.183 · above ask\n∆OI: 49.16 → 49.16\nCredit:\n$469.95 ·\nNotional:\n$552,878.40\nSpot:\n$46,073.20\nMax profit:\n$469.95 ·\nMax loss:\n$2.53K\nExpiry breakeven:\n$45,421.68 (-1.4%)\nExpiry P&L:\nMove        Spot       P&L\nFlat   $46,073.2  +$469.95\n-1.2%     $45,500  +$469.95\n-1.4%  $45,421.68     $0.00\n-2.3%     $45,000   -$2.53K\n-5%  $43,769.54   -$2.53K\n-10%  $41,465.88   -$2.53K\nGreeks:\nΔ +0.67 BTC · Γ -0.000535 BTC/$\nVega -$12.80/vol pt · Theta +$131.77/day\nID:\n4198941477579493376",
-      "url": "https://t.me/laevitas/607857",
-      "utc": "2026-12-19T00:51:57+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 05:32:04 UTC\n🟢\nBUY 2 BTC\n·\n47,000 Put · 21 Dec 26\n@ $751.267 · IV 51.39%\nBid $657.359 · Ask $680.836 · above ask\n∆OI: 22.6 → 22.6\nCost:\n$1,502.53 ·\nNotional:\n$93,908.40\nSpot:\n$46,954.20\nMax profit:\n$92.5K ·\nMax loss:\n$1.5K\nExpiry breakeven:\n$46,248.73 (-1.5%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $49,301.91   -$1.5K\n+0.1%     $47,000   -$1.5K\nFlat   $46,954.2  -$1.41K\n-1.5%  $46,248.73    $0.00\n-5%  $44,606.49  +$3.28K\nGreeks:\nΔ -1.00 BTC · Γ +0.000436 BTC/$\nVega +$28.43/vol pt · Theta -$347.49/day\nID:\n4199535967625252864",
+      "url": "https://t.me/laevitas/607894",
+      "utc": "2026-12-19T05:47:14+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607858",
-      "post_id": 607858,
+      "key": "laevitas/607895",
+      "post_id": 607895,
       "source": "public_html",
-      "text": "BULL CALL SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 00:37:11 UTC\n🔴\nSELL 6 BTC\n·\n46,500 Call · 20 Dec 26\n@ $211.895 · IV 35.89%\nBid $276.385 · Ask $299.417 · below bid\n∆OI: 111.3 → 111.3\n🟢\nBUY 6 BTC\n·\n46,000 Call · 20 Dec 26\n@ $446.822 · IV 39.06%\nBid $529.737 · Ask $552.769 · below bid\n∆OI: 123.15 → 123.15\nCost:\n$1,409.56 ·\nNotional:\n$552,769.20\nSpot:\n$46,064.10\nMax profit:\n$1.59K ·\nMax loss:\n$1.41K\nExpiry breakeven:\n$46,234.93 (+0.4%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $48,367.31  +$1.59K\n+0.9%     $46,500  +$1.59K\n+0.4%  $46,234.93    $0.00\nFlat   $46,064.1  -$1.02K\n-0.1%     $46,000  -$1.41K\n-5%  $43,760.89  -$1.41K\nGreeks:\nΔ +1.16 BTC · Γ +9.28e-06 BTC/$\nVega +$5.60/vol pt · Theta -$156.77/day\nID:\n4198942276678291456",
-      "url": "https://t.me/laevitas/607858",
-      "utc": "2026-12-19T00:52:21+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 05:52:39 UTC\n🟢\nBUY 2 BTC\n·\n47,000 Put · 21 Dec 26\n@ $682.944 · IV 51.51%\nBid $682.944 · Ask $706.494 · at bid\n∆OI: 26.6 → 26.6\nCost:\n$1,365.89 ·\nNotional:\n$94,199.20\nSpot:\n$47,099.60\nMax profit:\n$92.63K ·\nMax loss:\n$1.37K\nExpiry breakeven:\n$46,317.06 (-1.7%)\nExpiry P&L:\nMove        Spot      P&L\nFlat   $47,099.6  -$1.37K\n-0.2%     $47,000  -$1.37K\n-1.7%  $46,317.06    $0.00\n-5%  $44,744.62  +$3.14K\n-10%  $42,389.64  +$7.85K\nGreeks:\nΔ -0.94 BTC · Γ +0.000434 BTC/$\nVega +$28.35/vol pt · Theta -$349.64/day\nID:\n4199577406509912064",
+      "url": "https://t.me/laevitas/607895",
+      "utc": "2026-12-19T06:07:49+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607859",
-      "post_id": 607859,
+      "key": "laevitas/607896",
+      "post_id": 607896,
       "source": "public_html",
-      "text": "SHORT CALL\nOKX · ETH · BLOCK TRADE\n19 Dec 2026 00:38:28 UTC\n🔴\nSELL 1 ETH\n·\n1,800 Call · 26 Mar 27\n@ $116.278 · IV 64.76%\nBid $119.675 · Ask $121.219 · below bid\n∆OI: 1,886.2 → 1,886.2\nCredit:\n$116.28 ·\nNotional:\n$1,544.19\nSpot:\n$1,544.19\nMax profit:\n$116.28 ·\nMax loss:\nunbounded\nExpiry breakeven:\n$1,916.28 (+24.1%)\nExpiry P&L:\nMove       Spot       P&L\n+30%  $2,007.45   -$91.17\n+25%  $1,930.24   -$13.96\n+24.1%  $1,916.28     $0.00\n+16.6%     $1,800  +$116.28\nFlat  $1,544.19  +$116.28\nGreeks:\nΔ -0.39 ETH · Γ -0.000741 ETH/$\nVega -$3.05/vol pt · Theta +$1.01/day\nID:\n4198944866174472192",
-      "url": "https://t.me/laevitas/607859",
-      "utc": "2026-12-19T00:53:38+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 05:52:42 UTC\n🟢\nBUY 2 BTC\n·\n47,000 Put · 21 Dec 26\n@ $682.927 · IV 51.51%\nBid $682.927 · Ask $706.476 · at bid\n∆OI: 26.6 → 26.6\nCost:\n$1,365.85 ·\nNotional:\n$94,196.80\nSpot:\n$47,098.40\nMax profit:\n$92.63K ·\nMax loss:\n$1.37K\nExpiry breakeven:\n$46,317.07 (-1.7%)\nExpiry P&L:\nMove        Spot      P&L\nFlat   $47,098.4  -$1.37K\n-0.2%     $47,000  -$1.37K\n-1.7%  $46,317.07    $0.00\n-5%  $44,743.48  +$3.15K\n-10%  $42,388.56  +$7.86K\nGreeks:\nΔ -0.94 BTC · Γ +0.000434 BTC/$\nVega +$28.35/vol pt · Theta -$349.65/day\nID:\n4199577508582502400",
+      "url": "https://t.me/laevitas/607896",
+      "utc": "2026-12-19T06:07:52+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607860",
-      "post_id": 607860,
+      "key": "laevitas/607897",
+      "post_id": 607897,
       "source": "public_html",
-      "text": "SHORT CALL\nOKX · ETH · BLOCK TRADE\n19 Dec 2026 00:39:15 UTC\n🔴\nSELL 3 ETH\n·\n2,100 Call · 25 Jun 27\n@ $124.94 · IV 63.45%\nBid $125.711 · Ask $127.254 · below bid\n∆OI: 709.3 → 709.3\nCredit:\n$374.82 ·\nNotional:\n$4,627.41\nSpot:\n$1,542.47\nMax profit:\n$374.82 ·\nMax loss:\nunbounded\nExpiry breakeven:\n$2,224.94 (+44.2%)\nExpiry P&L:\nMove       Spot       P&L\n+50%   $2,313.7  -$266.29\n+45%  $2,236.58   -$34.92\n+44.2%  $2,224.94     $0.00\n+36.1%     $2,100  +$374.82\nFlat  $1,542.47  +$374.82\nGreeks:\nΔ -0.98 ETH · Γ -0.00154 ETH/$\nVega -$11.99/vol pt · Theta +$2.02/day\nID:\n4198946431421616128",
-      "url": "https://t.me/laevitas/607860",
-      "utc": "2026-12-19T00:54:24+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 06:04:33 UTC\n🟢\nBUY 2 BTC\n·\n47,250 Put · 21 Dec 26\n@ $846.198 · IV 50.42%\nBid $869.703 · Ask $893.209 · below bid\n∆OI: 10.51 → 10.51\nCost:\n$1,692.40 ·\nNotional:\n$94,022.00\nSpot:\n$47,011.00\nMax profit:\n$92.81K ·\nMax loss:\n$1.69K\nExpiry breakeven:\n$46,403.80 (-1.3%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $49,361.55  -$1.69K\n+0.5%     $47,250  -$1.69K\nFlat     $47,011  -$1.21K\n-1.3%   $46,403.8    $0.00\n-5%  $44,660.45  +$3.49K\nGreeks:\nΔ -1.09 BTC · Γ +0.000443 BTC/$\nVega +$28.13/vol pt · Theta -$340.92/day\nID:\n4199601350751268864",
+      "url": "https://t.me/laevitas/607897",
+      "utc": "2026-12-19T06:19:43+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607861",
-      "post_id": 607861,
+      "key": "laevitas/607898",
+      "post_id": 607898,
       "source": "public_html",
-      "text": "CUSTOM STRATEGY\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 01:16:57 UTC\n🟢\nBUY 15 BTC\n·\n47,000 Call · 22 Dec 26\n@ $623.991 · IV 54.79%\nBid $577.769 · Ask $623.991 · at ask\n🟢\nBUY 15 BTC\n·\n45,500 Put · 21 Dec 26\n@ $388.261 · IV 47.71%\nBid $392.883 · Ask $415.994 · below bid\nCost:\n$15,183.78 ·\nNotional:\n$1,386,646.50\nSpot:\n$46,221.55\nTrade insight\nBought 45,500 put at low vol (12th pct) vs 30d comparable options.\nPayoff limits:\nmodel-dependent\nFirst-expiry P&L:\nMove        Spot      P&L\n+5%  $48,532.63  +$9.16K\n+1.7%     $47,000  -$7.12K\nFlat  $46,221.55  -$11.7K\n-1.6%     $45,500  -$13.9K\n-5%  $43,910.47  +$8.72K\nGreeks:\nΔ +0.79 BTC · Γ +0.00551 BTC/$\nVega +$449.76/vol pt · Theta -$4.18K/day\nID:\nBLOCK-312083",
-      "url": "https://t.me/laevitas/607861",
-      "utc": "2026-12-19T01:17:06+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 06:10:11 UTC\n🟢\nBUY 2 BTC\n·\n47,250 Put · 21 Dec 26\n@ $796.247 · IV 51.15%\nBid $895.189 · Ask $942.304 · below bid\n∆OI: 10.51 → 10.51\nCost:\n$1,592.49 ·\nNotional:\n$94,230.40\nSpot:\n$47,115.20\nMax profit:\n$92.91K ·\nMax loss:\n$1.59K\nExpiry breakeven:\n$46,453.75 (-1.4%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $49,470.96  -$1.59K\n+0.3%     $47,250  -$1.59K\nFlat   $47,115.2  -$1.32K\n-1.4%  $46,453.75    $0.00\n-5%  $44,759.44  +$3.39K\nGreeks:\nΔ -1.04 BTC · Γ +0.000438 BTC/$\nVega +$28.31/vol pt · Theta -$348.71/day\nID:\n4199612706007265280",
+      "url": "https://t.me/laevitas/607898",
+      "utc": "2026-12-19T06:25:21+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607862",
-      "post_id": 607862,
+      "key": "laevitas/607899",
+      "post_id": 607899,
       "source": "public_html",
-      "text": "LONG STRANGLE\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 01:30:09 UTC\n🟢\nBUY 15 BTC\n·\n46,000 Put · 21 Dec 26\n@ $369.886 · IV 48.37%\nBid $351.158 · Ask $397.979 · inside spread\n🟢\nBUY 15 BTC\n·\n47,500 Call · 21 Dec 26\n@ $393.297 · IV 45.75%\nBid $374.568 · Ask $421.389 · inside spread\nCost:\n$11,447.74 ·\nNotional:\n$1,404,630.90\nSpot:\n$46,821.03\nTrade insight\nBought 46,000 put at low vol (11th pct) vs 30d comparable options.\nMax profit:\nunbounded ·\nMax loss:\n$11.45K\nExpiry breakeven:\n$45,236.82 (-3.4%), $48,263.18 (+3.1%)\nExpiry P&L:\nMove        Spot       P&L\n+5%  $49,162.08  +$13.48K\n+3.1%  $48,263.18     $0.00\n+1.5%     $47,500  -$11.45K\nFlat  $46,821.03  -$11.45K\n-1.8%     $46,000  -$11.45K\n-3.4%  $45,236.82     $0.00\n-5%  $44,479.98  +$11.35K\nGreeks:\nΔ +0.55 BTC · Γ +0.00628 BTC/$\nVega +$402.21/vol pt · Theta -$4.17K/day\nID:\nBLOCK-312084",
-      "url": "https://t.me/laevitas/607862",
-      "utc": "2026-12-19T01:30:18+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 06:10:25 UTC\n🟢\nBUY 2 BTC\n·\n47,250 Put · 21 Dec 26\n@ $787.21 · IV 51.03%\nBid $895.628 · Ask $919.197 · below bid\n∆OI: 10.51 → 10.51\nCost:\n$1,574.42 ·\nNotional:\n$94,276.60\nSpot:\n$47,138.30\nMax profit:\n$92.93K ·\nMax loss:\n$1.57K\nExpiry breakeven:\n$46,462.79 (-1.4%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $49,495.22  -$1.57K\n+0.2%     $47,250  -$1.57K\nFlat   $47,138.3  -$1.35K\n-1.4%  $46,462.79    $0.00\n-5%  $44,781.39  +$3.36K\nGreeks:\nΔ -1.03 BTC · Γ +0.000439 BTC/$\nVega +$28.34/vol pt · Theta -$348.27/day\nID:\n4199613152281210880",
+      "url": "https://t.me/laevitas/607899",
+      "utc": "2026-12-19T06:25:33+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607863",
-      "post_id": 607863,
+      "key": "laevitas/607900",
+      "post_id": 607900,
       "source": "public_html",
-      "text": "LONG STRANGLE\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 01:31:30 UTC\n🟢\nBUY 12.5 BTC\n·\n47,500 Call · 21 Dec 26\n@ $331.453 · IV 44.39%\nBid $326.784 · Ask $373.468 · inside spread\n🟢\nBUY 12.5 BTC\n·\n46,000 Put · 21 Dec 26\n@ $429.488 · IV 49.65%\nBid $396.809 · Ask $443.493 · inside spread\nCost:\n$9,511.76 ·\nNotional:\n$1,167,086.76\nSpot:\n$46,683.47\nTrade insight\nBought 47,500 call at low vol (15th pct) vs 30d comparable options.\nMax profit:\nunbounded ·\nMax loss:\n$9.51K\nExpiry breakeven:\n$45,239.06 (-3.1%), $48,260.94 (+3.4%)\nExpiry P&L:\nMove        Spot       P&L\n+5%  $49,017.64   +$9.46K\n+3.4%  $48,260.94     $0.00\n+1.7%     $47,500   -$9.51K\nFlat  $46,683.47   -$9.51K\n-1.5%     $46,000   -$9.51K\n-3.1%  $45,239.06     $0.00\n-5%   $44,349.3  +$11.12K\nGreeks:\nΔ -0.37 BTC · Γ +0.00524 BTC/$\nVega +$333.49/vol pt · Theta -$3.46K/day\nID:\nBLOCK-312085",
-      "url": "https://t.me/laevitas/607863",
-      "utc": "2026-12-19T01:31:39+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 06:10:41 UTC\n🟢\nBUY 2 BTC\n·\n47,250 Put · 21 Dec 26\n@ $777.995 · IV 51.51%\nBid $895.873 · Ask $919.448 · below bid\n∆OI: 10.51 → 10.51\nCost:\n$1,555.99 ·\nNotional:\n$94,302.40\nSpot:\n$47,151.20\nMax profit:\n$92.94K ·\nMax loss:\n$1.56K\nExpiry breakeven:\n$46,472.01 (-1.4%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $49,508.76  -$1.56K\n+0.2%     $47,250  -$1.56K\nFlat   $47,151.2  -$1.36K\n-1.4%  $46,472.01    $0.00\n-5%  $44,793.64  +$3.36K\nGreeks:\nΔ -1.03 BTC · Γ +0.000435 BTC/$\nVega +$28.36/vol pt · Theta -$351.82/day\nID:\n4199613710962495488",
+      "url": "https://t.me/laevitas/607900",
+      "utc": "2026-12-19T06:25:51+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607864",
-      "post_id": 607864,
+      "key": "laevitas/607901",
+      "post_id": 607901,
       "source": "public_html",
-      "text": "LONG RATIO CALL SPREAD\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 01:40:31 UTC\n🟢\nBUY 75 BTC\n·\n51,000 Call · 25 Dec 26\n@ $372.536 · IV 63.04%\nBid $353.673 · Ask $377.251 · inside spread\n🔴\nSELL 25 BTC\n·\n48,000 Call · 25 Dec 26\n@ $1,141.18 · IV 61.29%\nBid $1,131.75 · Ask $1,178.91 · inside spread\nCredit:\n$589.45 ·\nNotional:\n$4,715,640.00\nSpot:\n$47,156.40\nMax profit:\nunbounded ·\nMax loss:\n$74.41K\nExpiry breakeven:\n$48,023.58 (+1.8%), $52,488.21 (+11.3%)\nExpiry P&L:\nMove        Spot        P&L\n+20%  $56,587.68  +$204.97K\n+15%  $54,229.86   +$87.08K\n+11.3%  $52,488.21      $0.00\n+8.2%     $51,000   -$74.41K\n+1.8%  $48,023.58      $0.00\n+1.8%     $48,000   +$589.45\nFlat   $47,156.4   +$589.45\nGreeks:\nΔ +2.95 BTC · Γ +0.0025 BTC/$\nVega +$618.27/vol pt · Theta -$3.2K/day\nID:\nBLOCK-312086",
-      "url": "https://t.me/laevitas/607864",
-      "utc": "2026-12-19T01:40:40+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 06:10:53 UTC\n🟢\nBUY 2 BTC\n·\n47,250 Put · 21 Dec 26\n@ $778.066 · IV 51.51%\nBid $872.377 · Ask $919.532 · below bid\n∆OI: 10.51 → 10.51\nCost:\n$1,556.13 ·\nNotional:\n$94,311.00\nSpot:\n$47,155.50\nMax profit:\n$92.94K ·\nMax loss:\n$1.56K\nExpiry breakeven:\n$46,471.93 (-1.4%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $49,513.28  -$1.56K\n+0.2%     $47,250  -$1.56K\nFlat   $47,155.5  -$1.37K\n-1.4%  $46,471.93    $0.00\n-5%  $44,797.72  +$3.35K\nGreeks:\nΔ -1.03 BTC · Γ +0.000435 BTC/$\nVega +$28.36/vol pt · Theta -$351.89/day\nID:\n4199614100864995328",
+      "url": "https://t.me/laevitas/607901",
+      "utc": "2026-12-19T06:26:03+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607865",
-      "post_id": 607865,
+      "key": "laevitas/607902",
+      "post_id": 607902,
       "source": "public_html",
-      "text": "BULL DIAGONAL SPREAD (Calls)\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 01:44:01 UTC\n🟢\nBUY 100 BTC\n·\n49,000 Call · 29 Jan 27\n@ $3,215.28 · IV 62.83%\nBid $3,111.56 · Ask $3,182.28 · above ask\n🔴\nSELL 100 BTC\n·\n47,500 Call · 19 Dec 26\n@ $207.437 · IV 71.54%\nBid $198.008 · Ask $221.581 · inside spread\nCost:\n$300,784.21 ·\nNotional:\n$9,428,972.00\nSpot:\n$47,144.86\nPayoff limits:\nmodel-dependent\nFirst-expiry P&L:\nMove        Spot       P&L\n+10%  $51,859.35  -$155.7K\n+5%   $49,502.1  -$62.42K\n+3.9%     $49,000   -$39.9K\n+0.8%     $47,500  +$33.19K\nFlat  $47,144.86  +$16.29K\nGreeks:\nΔ +11.83 BTC · Γ -0.0371 BTC/$\nVega +$5.84K/vol pt · Theta +$59.25K/day\nID:\nBLOCK-312087",
-      "url": "https://t.me/laevitas/607865",
-      "utc": "2026-12-19T01:44:10+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 07:21:25 UTC\n🟢\nBUY 5 BTC\n·\n47,500 Put · 21 Dec 26\n@ $904.658 · IV 48.71%\nBid $848.117 · Ask $871.676 · above ask\n∆OI: 27.27 → 27.27\nCost:\n$4,523.29 ·\nNotional:\n$235,588.00\nSpot:\n$47,117.60\nMax profit:\n$232.98K ·\nMax loss:\n$4.52K\nExpiry breakeven:\n$46,595.34 (-1.1%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $49,473.48  -$4.52K\n+0.8%     $47,500  -$4.52K\nFlat   $47,117.6  -$2.61K\n-1.1%  $46,595.34    $0.00\n-5%  $44,761.72  +$9.17K\nGreeks:\nΔ -2.91 BTC · Γ +0.00114 BTC/$\nVega +$68.59/vol pt · Theta -$824.11/day\nID:\n4199756115669921792",
+      "url": "https://t.me/laevitas/607902",
+      "utc": "2026-12-19T07:36:35+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607866",
-      "post_id": 607866,
+      "key": "laevitas/607903",
+      "post_id": 607903,
       "source": "public_html",
-      "text": "BULL DIAGONAL SPREAD (Calls)\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 01:46:32 UTC\n🟢\nBUY 100 BTC\n·\n50,000 Call · 29 Jan 27\n@ $2,742.35 · IV 61.94%\nBid $2,681.2 · Ask $2,728.24 · above ask\n🔴\nSELL 100 BTC\n·\n47,500 Call · 19 Dec 26\n@ $141.116 · IV 64.80%\nBid $145.82 · Ask $178.747 · below bid\nCost:\n$260,123.85 ·\nNotional:\n$9,407,734.00\nSpot:\n$47,038.67\nPayoff limits:\nmodel-dependent\nFirst-expiry P&L:\nMove        Spot        P&L\n+15%  $54,094.47  -$254.14K\n+10%  $51,742.54  -$171.01K\n+6.3%     $50,000   -$96.77K\n+1%     $47,500   +$30.08K\nFlat  $47,038.67   +$10.07K\nGreeks:\nΔ +13.61 BTC · Γ -0.0381 BTC/$\nVega +$5.77K/vol pt · Theta +$48.88K/day\nID:\nBLOCK-312088",
-      "url": "https://t.me/laevitas/607866",
-      "utc": "2026-12-19T01:46:40+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 07:22:25 UTC\n🟢\nBUY 5 BTC\n·\n47,500 Put · 21 Dec 26\n@ $895.455 · IV 48.95%\nBid $848.326 · Ask $871.89 · above ask\n∆OI: 27.27 → 27.27\nCost:\n$4,477.27 ·\nNotional:\n$235,646.00\nSpot:\n$47,129.20\nMax profit:\n$233.02K ·\nMax loss:\n$4.48K\nExpiry breakeven:\n$46,604.55 (-1.1%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $49,485.66  -$4.48K\n+0.8%     $47,500  -$4.48K\nFlat   $47,129.2  -$2.62K\n-1.1%  $46,604.55    $0.00\n-5%  $44,772.74  +$9.16K\nGreeks:\nΔ -2.89 BTC · Γ +0.00114 BTC/$\nVega +$68.70/vol pt · Theta -$829.91/day\nID:\n4199758110715777024",
+      "url": "https://t.me/laevitas/607903",
+      "utc": "2026-12-19T07:37:34+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607867",
-      "post_id": 607867,
+      "key": "laevitas/607904",
+      "post_id": 607904,
       "source": "public_html",
-      "text": "SHORT CALL\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 01:45:44 UTC\n🔴\nSELL 0.58 BTC\n·\n47,500 Call · 19 Dec 26\n@ $174.335 · IV 62.01%\nBid $103.659 · Ask $108.371 · above ask\n∆OI: 181.12 → 181.12\nCredit:\n$101.11 ·\nNotional:\n$27,328.27\nSpot:\n$47,117.70\nMax profit:\n$101.11 ·\nMax loss:\nunbounded\nExpiry breakeven:\n$47,674.34 (+1.2%)\nExpiry P&L:\nMove        Spot       P&L\n+10%  $51,829.47   -$2.41K\n+5%  $49,473.58   -$1.04K\n+1.2%  $47,674.34     $0.00\n+0.8%     $47,500  +$101.11\nFlat   $47,117.7  +$101.11\nGreeks:\nΔ -0.18 BTC · Γ -0.000264 BTC/$\nVega -$2.59/vol pt · Theta +$309.30/day\nID:\n4199080292801556480",
-      "url": "https://t.me/laevitas/607867",
-      "utc": "2026-12-19T02:00:54+00:00"
+      "text": "BEAR CALL SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 07:30:53 UTC\n🔴\nSELL 0.04 BTC\n·\n47,500 Call · 20 Dec 26\n@ $235.413 · IV 42.48%\nBid $235.413 · Ask $258.954 · at bid\n∆OI: 219.06 → 219.06\n🟢\nBUY 0.04 BTC\n·\n48,000 Call · 20 Dec 26\n@ $131.831 · IV 45.90%\nBid $131.831 · Ask $136.54 · at bid\n∆OI: 160.84 → 160.84\nCredit:\n$4.14 ·\nNotional:\n$3,766.60\nSpot:\n$47,082.60\nMax profit:\n$4.14 ·\nMax loss:\n$15.86\nExpiry breakeven:\n$47,603.58 (+1.1%)\nExpiry P&L:\nMove        Spot      P&L\n+10%  $51,790.86  -$15.86\n+5%  $49,436.73  -$15.86\n+1.9%     $48,000  -$15.86\n+1.1%  $47,603.58    $0.00\n+0.9%     $47,500   +$4.14\nFlat   $47,082.6   +$4.14\nGreeks:\nΔ -0.00538 BTC · Γ -3.75e-06 BTC/$\nVega -$0.08/vol pt · Theta +$1.11/day\nID:\n4199775182069927936",
+      "url": "https://t.me/laevitas/607904",
+      "utc": "2026-12-19T07:46:03+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607868",
-      "post_id": 607868,
+      "key": "laevitas/607905",
+      "post_id": 607905,
       "source": "public_html",
-      "text": "SHORT CALL\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 01:51:11 UTC\n🔴\nSELL 0.06 BTC\n·\n46,000 Call · 21 Dec 26\n@ $1,328.55 · IV 51.03%\nBid $1,337.94 · Ask $1,384.88 · below bid\n∆OI: 61.78 → 61.78\nCredit:\n$79.71 ·\nNotional:\n$2,816.71\nSpot:\n$46,945.20\nMax profit:\n$79.71 ·\nMax loss:\nunbounded\nExpiry breakeven:\n$47,328.55 (+0.8%)\nExpiry P&L:\nMove        Spot       P&L\n+5%  $49,292.46  -$117.83\n+0.8%  $47,328.55     $0.00\nFlat   $46,945.2   +$23.00\n-2%     $46,000   +$79.71\n-5%  $44,597.94   +$79.71\nGreeks:\nΔ -0.0421 BTC · Γ -1.11e-05 BTC/$\nVega -$0.77/vol pt · Theta +$8.69/day\nID:\n4199091246377447424",
-      "url": "https://t.me/laevitas/607868",
-      "utc": "2026-12-19T02:06:22+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 07:34:55 UTC\n🟢\nBUY 5 BTC\n·\n47,250 Put · 21 Dec 26\n@ $731.071 · IV 50.42%\nBid $707.489 · Ask $754.654 · inside spread\n∆OI: 24.54 → 24.54\nCost:\n$3,655.36 ·\nNotional:\n$235,829.50\nSpot:\n$47,165.90\nMax profit:\n$232.59K ·\nMax loss:\n$3.66K\nExpiry breakeven:\n$46,518.93 (-1.4%)\nExpiry P&L:\nMove        Spot      P&L\n+5%   $49,524.2  -$3.66K\n+0.2%     $47,250  -$3.66K\nFlat   $47,165.9  -$3.23K\n-1.4%  $46,518.93    $0.00\n-5%   $44,807.6  +$8.56K\nGreeks:\nΔ -2.56 BTC · Γ +0.00113 BTC/$\nVega +$69.92/vol pt · Theta -$873.62/day\nID:\n4199783271171076096",
+      "url": "https://t.me/laevitas/607905",
+      "utc": "2026-12-19T07:50:04+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607869",
-      "post_id": 607869,
+      "key": "laevitas/607906",
+      "post_id": 607906,
       "source": "public_html",
-      "text": "SELL CALL\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 02:28:48 UTC\n🔴\nSELL 25 BTC\n·\n62,000 Call · 29 Jan 27\n@ $446.188 · IV 60.70%\nBid $446.188 · Ask $493.155 · at bid\nCredit:\n$11,154.71 ·\nNotional:\n$1,174,179.50\nSpot:\n$46,967.18\nMax profit:\n$11.15K ·\nMax loss:\nunbounded\nExpiry breakeven:\n$62,446.19 (+33%)\nExpiry P&L:\nMove        Spot       P&L\n+40%  $65,754.05   -$82.7K\n+35%  $63,405.69  -$23.99K\n+33%  $62,446.19     $0.00\n+32%     $62,000  +$11.15K\nFlat  $46,967.18  +$11.15K\nGreeks:\nΔ -2.60 BTC · Γ -0.000471 BTC/$\nVega -$712.58/vol pt · Theta +$524.54/day\nID:\nBLOCK-312089",
-      "url": "https://t.me/laevitas/607869",
-      "utc": "2026-12-19T02:28:57+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 07:35:10 UTC\n🟢\nBUY 5 BTC\n·\n47,250 Put · 21 Dec 26\n@ $731.226 · IV 49.07%\nBid $707.639 · Ask $754.814 · inside spread\n∆OI: 24.54 → 24.54\nCost:\n$3,656.13 ·\nNotional:\n$235,879.50\nSpot:\n$47,175.90\nMax profit:\n$232.59K ·\nMax loss:\n$3.66K\nExpiry breakeven:\n$46,518.77 (-1.4%)\nExpiry P&L:\nMove        Spot      P&L\n+5%   $49,534.7  -$3.66K\n+0.2%     $47,250  -$3.66K\nFlat   $47,175.9  -$3.29K\n-1.4%  $46,518.77    $0.00\n-5%   $44,817.1  +$8.51K\nGreeks:\nΔ -2.55 BTC · Γ +0.00116 BTC/$\nVega +$69.94/vol pt · Theta -$850.66/day\nID:\n4199783791331872768",
+      "url": "https://t.me/laevitas/607906",
+      "utc": "2026-12-19T07:50:20+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607870",
-      "post_id": 607870,
+      "key": "laevitas/607907",
+      "post_id": 607907,
       "source": "public_html",
-      "text": "BULL DIAGONAL SPREAD (Calls)\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 02:30:26 UTC\n🟢\nBUY 100 BTC\n·\n49,000 Call · 25 Dec 26\n@ $741.004 · IV 62.97%\nBid $680.036 · Ask $726.935 · above ask\n🔴\nSELL 100 BTC\n·\n47,500 Call · 19 Dec 26\n@ $79.7283 · IV 61.38%\nBid $75.0384 · Ask $93.798 · inside spread\nCost:\n$66,127.60 ·\nNotional:\n$9,379,802.00\nSpot:\n$46,899.01\nPayoff limits:\nmodel-dependent\nFirst-expiry P&L:\nMove        Spot        P&L\n+10%  $51,588.91  -$151.79K\n+5%  $49,243.96   -$69.85K\n+4.5%     $49,000   -$58.35K\n+1.3%     $47,500   +$25.61K\nFlat  $46,899.01    +$5.41K\nGreeks:\nΔ +10.56 BTC · Γ -0.0304 BTC/$\nVega +$1.83K/vol pt · Theta +$33.91K/day\nID:\nBLOCK-312090",
-      "url": "https://t.me/laevitas/607870",
-      "utc": "2026-12-19T02:30:34+00:00"
-    },
-    {
-      "channel": "laevitas",
-      "has_media": true,
-      "has_verified_timestamp": true,
-      "key": "laevitas/607871",
-      "post_id": 607871,
-      "source": "public_html",
-      "text": "SHORT CALL\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 02:17:41 UTC\n🔴\nSELL 0.1 BTC\n·\n72,000 Call · 25 Dec 26\n@ $14.0964 · IV 126.95%\nBid $14.0964 · Ask $18.7952 · at bid\n∆OI: 388.76 → 388.76\nCredit:\n$1.41 ·\nNotional:\n$4,698.81\nSpot:\n$46,988.10\nMax profit:\n$1.41 ·\nMax loss:\nunbounded\nExpiry breakeven:\n$72,014.10 (+53.3%)\nExpiry P&L:\nMove        Spot       P&L\n+70%  $79,879.77  -$786.57\n+60%  $75,180.96  -$316.69\n+53.3%   $72,014.1     $0.00\n+53.2%     $72,000    +$1.41\nFlat   $46,988.1    +$1.41\nGreeks:\nΔ -0.000641 BTC · Γ -2.31e-07 BTC/$\nVega -$0.11/vol pt · Theta +$1.13/day\nID:\n4199144616412819456",
-      "url": "https://t.me/laevitas/607871",
-      "utc": "2026-12-19T02:32:50+00:00"
-    },
-    {
-      "channel": "laevitas",
-      "has_media": true,
-      "has_verified_timestamp": true,
-      "key": "laevitas/607872",
-      "post_id": 607872,
-      "source": "public_html",
-      "text": "BULL DIAGONAL SPREAD (Calls)\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 02:43:50 UTC\n🟢\nBUY 20 BTC\n·\n48,000 Call · 21 Dec 26\n@ $290.646 · IV 48.65%\nBid $257.831 · Ask $304.71 · inside spread\n🔴\nSELL 10 BTC\n·\n46,500 Call · 19 Dec 26\n@ $478.163 · IV 56.26%\nBid $445.348 · Ask $515.666 · inside spread\nCost:\n$1,031.29 ·\nNotional:\n$1,406,356.60\nSpot:\n$46,878.45\nPayoff limits:\nmodel-dependent\nFirst-expiry P&L:\nMove        Spot       P&L\n+5%  $49,222.37   +$1.21K\n+2.4%     $48,000   -$2.24K\nFlat  $46,878.45  +$434.89\n-0.8%     $46,500    +$2.5K\n-5%  $44,534.53  -$804.26\nGreeks:\nΔ -1.78 BTC · Γ -0.00143 BTC/$\nVega +$204.57/vol pt · Theta +$2.26K/day\nID:\nBLOCK-312091",
-      "url": "https://t.me/laevitas/607872",
-      "utc": "2026-12-19T02:43:58+00:00"
-    },
-    {
-      "channel": "laevitas",
-      "has_media": true,
-      "has_verified_timestamp": true,
-      "key": "laevitas/607873",
-      "post_id": 607873,
-      "source": "public_html",
-      "text": "SELL CALL\nDeribit · BTC · TRADE\n19 Dec 2026 02:46:17 UTC\n🔴\nSELL 21.2 BTC\n·\n55,000 Call · 24 Sep 27\n@ $6,818.72 · IV 56.54%\nBid $6,724.99 · Ask $6,818.72 · at ask\nCredit:\n$144,556.82 ·\nNotional:\n$993,517.65\nSpot:\n$46,864.04\nMax profit:\n$144.56K ·\nMax loss:\nunbounded\nExpiry breakeven:\n$61,818.72 (+31.9%)\nExpiry P&L:\nMove        Spot        P&L\n+40%  $65,609.66   -$80.37K\n+35%  $63,266.45   -$30.69K\n+31.9%  $61,818.72      $0.00\n+17.4%     $55,000  +$144.56K\nFlat  $46,864.04  +$144.56K\nGreeks:\nΔ -9.95 BTC · Γ -0.000364 BTC/$\nVega -$3.46K/vol pt · Theta +$349.96/day\nID:\n492760509",
-      "url": "https://t.me/laevitas/607873",
-      "utc": "2026-12-19T02:46:21+00:00"
-    },
-    {
-      "channel": "laevitas",
-      "has_media": true,
-      "has_verified_timestamp": true,
-      "key": "laevitas/607874",
-      "post_id": 607874,
-      "source": "public_html",
-      "text": "CUSTOM STRATEGY\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 02:49:33 UTC\n🟢\nBUY 20 BTC\n·\n50,000 Call · 22 Dec 26\n@ $168.416 · IV 61.12%\nBid $145.025 · Ask $159.059 · above ask\n🟢\nBUY 10 BTC\n·\n44,500 Put · 22 Dec 26\n@ $299.406 · IV 62.91%\nBid $280.693 · Ask $327.475 · inside spread\nCost:\n$6,362.38 ·\nNotional:\n$1,403,465.70\nSpot:\n$46,782.19\nMax profit:\nunbounded ·\nMax loss:\n$6.36K\nExpiry breakeven:\n$43,863.76 (-6.2%), $50,318.12 (+7.6%)\nExpiry P&L:\nMove        Spot       P&L\n+10%  $51,460.41  +$22.85K\n+7.6%  $50,318.12     $0.00\n+6.9%     $50,000   -$6.36K\nFlat  $46,782.19   -$6.36K\n-4.9%     $44,500   -$6.36K\n-6.2%  $43,863.76     $0.00\n-10%  $42,103.97   +$17.6K\nGreeks:\nΔ +0.68 BTC · Γ +0.00255 BTC/$\nVega +$304.14/vol pt · Theta -$2.92K/day\nID:\nBLOCK-312092",
-      "url": "https://t.me/laevitas/607874",
-      "utc": "2026-12-19T02:49:42+00:00"
-    },
-    {
-      "channel": "laevitas",
-      "has_media": true,
-      "has_verified_timestamp": true,
-      "key": "laevitas/607875",
-      "post_id": 607875,
-      "source": "public_html",
-      "text": "HEDGED OPTIONS STRATEGY\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 02:53:38 UTC\nOption\n🟢\nBUY 30 BTC\n·\n46,500 Put · 20 Dec 26\n@ $364.463 · IV 43.29%\nBid $350.445 · Ask $373.808 · inside spread\nOption\n🔴\nSELL 30 BTC\n·\n45,000 Put · 20 Dec 26\n@ $65.4164 · IV 51.07%\nBid $60.7438 · Ask $74.7616 · inside spread\nHedge\n🟢\nBUY 9.625 BTC\n·\nBTC-PERPETUAL\n@ $46,720\nBid $46,721 · Ask $46,721.5 · below bid\nCost:\n$8,971.39 ·\nOptions notional:\n$2,803,560.60 ·\nHedge notional:\n$449,680.00\nSpot:\n$46,726.01\nMax profit:\nunbounded ·\nMax loss:\n$413.65K\nExpiry breakeven:\n$42,976.77 (-8%), $45,955.76 (-1.6%), $47,652.09 (+2%)\nExpiry P&L:\nMove        Spot       P&L\n+5%  $49,062.31  +$13.57K\n+2%  $47,652.09     $0.00\nFlat  $46,726.01   -$8.91K\n-0.5%     $46,500  -$11.09K\n-1.6%  $45,955.76     $0.00\n-3.7%     $45,000  +$19.47K\n-8%  $42,976.77     $0.00\n-10%  $42,053.41   -$8.89K\nGreeks:\nΔ +0.021 BTC · Γ +0.00628 BTC/$\nVega +$175.86/vol pt · Theta -$2.69K/day\nID:\nBLOCK-312093",
-      "url": "https://t.me/laevitas/607875",
-      "utc": "2026-12-19T02:53:47+00:00"
-    },
-    {
-      "channel": "laevitas",
-      "has_media": true,
-      "has_verified_timestamp": true,
-      "key": "laevitas/607876",
-      "post_id": 607876,
-      "source": "public_html",
-      "text": "HEDGED OPTIONS STRATEGY\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 02:54:49 UTC\nOption\n🟢\nBUY 50 BTC\n·\n46,500 Put · 20 Dec 26\n@ $369.042 · IV 43.05%\nBid $350.356 · Ask $373.714 · inside spread\nOption\n🔴\nSELL 50 BTC\n·\n44,500 Put · 20 Dec 26\n@ $42.0428 · IV 55.51%\nBid $37.3714 · Ask $51.3856 · inside spread\nHedge\n🟢\nBUY 18.0411 BTC\n·\nBTC-PERPETUAL\n@ $46,720\nBid $46,717.5 · Ask $46,718 · above ask\nCost:\n$16,349.97 ·\nOptions notional:\n$4,671,419.00 ·\nHedge notional:\n$842,880.00\nSpot:\n$46,714.19\nMax profit:\nunbounded ·\nMax loss:\n$759.23K\nExpiry breakeven:\n$42,083.36 (-9.9%), $45,864.21 (-1.8%), $47,626.26 (+2%)\nExpiry P&L:\nMove        Spot       P&L\n+5%   $49,049.9  +$25.68K\n+2%  $47,626.26     $0.00\nFlat  $46,714.19  -$16.45K\n-0.5%     $46,500  -$20.32K\n-1.8%  $45,864.21     $0.00\n-4.7%     $44,500   +$43.6K\n-9.9%  $42,083.36     $0.00\n-10%  $42,042.77  -$732.30\nGreeks:\nΔ +0.0835 BTC · Γ +0.0128 BTC/$\nVega +$361.02/vol pt · Theta -$5.56K/day\nID:\nBLOCK-312094",
-      "url": "https://t.me/laevitas/607876",
-      "utc": "2026-12-19T02:54:58+00:00"
-    },
-    {
-      "channel": "laevitas",
-      "has_media": true,
-      "has_verified_timestamp": true,
-      "key": "laevitas/607877",
-      "post_id": 607877,
-      "source": "public_html",
-      "text": "HEDGED OPTIONS STRATEGY\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 02:57:51 UTC\nFull details below.",
-      "url": "https://t.me/laevitas/607877",
-      "utc": "2026-12-19T02:58:01+00:00"
+      "text": "BEAR CALL SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 07:35:16 UTC\n🔴\nSELL 0.2 BTC\n·\n47,500 Call · 20 Dec 26\n@ $268.9 · IV 41.26%\nBid $259.465 · Ask $283.053 · inside spread\n∆OI: 219.06 → 219.06\n🟢\nBUY 0.2 BTC\n·\n48,000 Call · 20 Dec 26\n@ $146.244 · IV 45.41%\nBid $146.244 · Ask $150.962 · at bid\n∆OI: 160.84 → 160.84\nCredit:\n$24.53 ·\nNotional:\n$18,870.20\nSpot:\n$47,175.50\nMax profit:\n$24.53 ·\nMax loss:\n$75.47\nExpiry breakeven:\n$47,622.66 (+0.9%)\nExpiry P&L:\nMove        Spot      P&L\n+10%  $51,893.05  -$75.47\n+5%  $49,534.28  -$75.47\n+1.7%     $48,000  -$75.47\n+0.9%  $47,622.66    $0.00\n+0.7%     $47,500  +$24.53\nFlat   $47,175.5  +$24.53\nGreeks:\nΔ -0.0284 BTC · Γ -1.93e-05 BTC/$\nVega -$0.35/vol pt · Theta +$4.03/day\nID:\n4199783985343606784",
+      "url": "https://t.me/laevitas/607907",
+      "utc": "2026-12-19T07:50:25+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": false,
       "has_verified_timestamp": true,
-      "key": "laevitas/607878",
-      "post_id": 607878,
+      "key": "laevitas/607908",
+      "post_id": 607908,
       "source": "public_html",
-      "text": "Option\n🟢\nBUY 37.5 BTC\n·\n46,500 Put · 21 Dec 26\n@ $598.538 · IV 49.61%\nBid $584.51 · Ask $631.27 · inside spread\nOption\n🔴\nSELL 37.5 BTC\n·\n45,000 Put · 21 Dec 26\n@ $191.719 · IV 54.17%\nBid $196.395 · Ask $219.776 · below bid\nHedge\n🟢\nBUY 9.76352 BTC\n·\nBTC-PERPETUAL\n@ $46,770\nBid $46,754.5 · Ask $46,755 · above ask\nCost:\n$15,255.70 ·\nOptions notional:\n$3,507,057.00 ·\nHedge notional:\n$456,640.00\nSpot:\n$46,760.76\nTrade insight\nBought 46,500 put at typical vol (23rd pct); Sold 45,000 put at low vol (16th pct) vs 30d comparable options.\nMax profit:\nunbounded ·\nMax loss:\n$415.65K\nExpiry breakeven:\n$42,571.28 (-9%), $45,854.93 (-1.9%), $48,332.52 (+3.4%)\nExpiry P&L:\nMove        Spot       P&L\n+5%   $49,098.8   +$7.48K\n+3.4%  $48,332.52     $0.00\nFlat  $46,760.76  -$15.35K\n-0.6%     $46,500  -$17.89K\n-1.9%  $45,854.93     $0.00\n-3.8%     $45,000  +$23.71K\n-9%  $42,571.28     $0.00\n-10%  $42,084.68   -$4.75K\nGreeks:\nΔ +0.0491 BTC · Γ +0.00326 BTC/$\nVega +$184.37/vol pt · Theta -$1.71K/day\nID:\nBLOCK-312095",
-      "url": "https://t.me/laevitas/607878",
-      "utc": "2026-12-19T02:58:02+00:00"
+      "text": "📦\nBLOCK FLOW — last 8h (00:00–08:00 UTC)\n────────────────────────\n💰\n$100M notional | 342 blocks | $2.1M premium\nvs prior 8h: -57% · vs 7d avg: -59%\n────────────────────────\n🏛\nBy venue\nDeribit   $82M  82%\nDerive    $15M  15%\nOKX      $3.2M   3%\nParadex  $216K  <1%\n────────────────────────\n🤝\nBy provider\nParadigm      $68M  68%  (Deribit $68M · Paradex $216K)\nVenue-native  $32M  32%\n────────────────────────\n🪙\nBy currency\nBTC $88M 87% · ETH $11M 11% · HYPE $654K 1% · ANT $472K <1% · other $235K\n────────────────────────\n🧩\nTop structures: Diagonal spread (calls) $33M · Buy call $16M · Hedged options strategy $11M\n🐋\nLargest: BTC 19DEC26/29JAN27 47.5k/49k bull diagonal spread (calls) — $9.4M (Paradigm · Deribit)\n🧭\nView: Bullish 70% · Bearish 25% · Long vol 5% · Short vol <1% · (rolls/other $39M)\n────────────────────────\n📊\nOptions Flows →\nhttps://v3.laevitas.ch/crypto/options-flows?window=24h\n#blockflow",
+      "url": "https://t.me/laevitas/607908",
+      "utc": "2026-12-19T08:03:16+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607879",
-      "post_id": 607879,
+      "key": "laevitas/607909",
+      "post_id": 607909,
       "source": "public_html",
-      "text": "BEAR PUT SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 02:51:42 UTC\n🔴\nSELL 0.1 BTC\n·\n46,500 Put · 25 Dec 26\n@ $1,350 · IV 62.68%\nBid $1,380 · Ask $1,425 · below bid\n∆OI: 0.1 → 0.1\n🟢\nBUY 0.1 BTC\n·\n47,000 Put · 25 Dec 26\n@ $1,590 · IV 63.90%\nBid $1,620 · Ask $1,670 · below bid\n∆OI: 0.11 → 0.11\nCost:\n$24.00 ·\nNotional:\n$9,365.40\nSpot:\n$46,827.00\nMax profit:\n$26.00 ·\nMax loss:\n$24.00\nExpiry breakeven:\n$46,760.00 (-0.1%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $49,168.35  -$24.00\n+0.4%     $47,000  -$24.00\nFlat     $46,827   -$6.70\n-0.1%     $46,760    $0.00\n-0.7%     $46,500  +$26.00\n-5%  $44,485.65  +$26.00\nGreeks:\nΔ -0.00514 BTC · Γ -1.16e-07 BTC/$\nVega +$0.02/vol pt · Theta -$0.34/day\nID:\n4199213094599634944",
-      "url": "https://t.me/laevitas/607879",
-      "utc": "2026-12-19T03:06:52+00:00"
+      "text": "BEAR CALL SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 07:50:49 UTC\n🔴\nSELL 0.04 BTC\n·\n48,000 Call · 01 Jan 27\n@ $1,787.65 · IV 60.61%\nBid $1,839.54 · Ask $1,863.12 · below bid\n∆OI: 63.68 → 63.68\n🟢\nBUY 0.04 BTC\n·\n51,000 Call · 01 Jan 27\n@ $787.699 · IV 59.45%\nBid $801.849 · Ask $825.433 · below bid\n∆OI: 69.35 → 69.35\nCredit:\n$40.00 ·\nNotional:\n$3,773.40\nSpot:\n$47,167.60\nMax profit:\n$40.00 ·\nMax loss:\n$80.00\nExpiry breakeven:\n$48,999.95 (+3.9%)\nExpiry P&L:\nMove        Spot      P&L\n+15%  $54,242.74  -$80.00\n+10%  $51,884.36  -$80.00\n+8.1%     $51,000  -$80.00\n+3.9%  $48,999.95    $0.00\n+1.8%     $48,000  +$40.00\nFlat   $47,167.6  +$40.00\nGreeks:\nΔ -0.00803 BTC · Γ -4.87e-07 BTC/$\nVega -$0.26/vol pt · Theta +$0.65/day\nID:\n4199815292534632448",
+      "url": "https://t.me/laevitas/607909",
+      "utc": "2026-12-19T08:05:58+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607880",
-      "post_id": 607880,
+      "key": "laevitas/607910",
+      "post_id": 607910,
       "source": "public_html",
-      "text": "BEAR PUT SPREAD\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 03:11:14 UTC\n🟢\nBUY 56.6 BTC\n·\n46,500 Put · 21 Dec 26\n@ $626.618 · IV 51.75%\nBid $584.531 · Ask $631.294 · inside spread\n🔴\nSELL 56.6 BTC\n·\n44,500 Put · 21 Dec 26\n@ $149.64 · IV 59.04%\nBid $144.964 · Ask $158.993 · inside spread\nCost:\n$26,996.94 ·\nNotional:\n$5,293,517.26\nSpot:\n$46,762.52\nMax profit:\n$86.2K ·\nMax loss:\n$27K\nExpiry breakeven:\n$46,023.02 (-1.6%)\nExpiry P&L:\nMove        Spot      P&L\nFlat  $46,762.52    -$27K\n-0.6%     $46,500    -$27K\n-1.6%  $46,023.02    $0.00\n-4.8%     $44,500  +$86.2K\n-5%  $44,424.39  +$86.2K\n-10%  $42,086.27  +$86.2K\nGreeks:\nΔ -17.08 BTC · Γ +0.00614 BTC/$\nVega +$364.04/vol pt · Theta -$3.54K/day\nID:\nBLOCK-312096",
-      "url": "https://t.me/laevitas/607880",
-      "utc": "2026-12-19T03:11:23+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 07:52:26 UTC\n🟢\nBUY 4 BTC\n·\n47,000 Put · 21 Dec 26\n@ $599.76 · IV 50.42%\nBid $566.702 · Ask $590.315 · above ask\n∆OI: 29.53 → 29.53\nCost:\n$2,399.04 ·\nNotional:\n$188,900.80\nSpot:\n$47,225.20\nMax profit:\n$185.6K ·\nMax loss:\n$2.4K\nExpiry breakeven:\n$46,400.24 (-1.7%)\nExpiry P&L:\nMove        Spot       P&L\nFlat   $47,225.2    -$2.4K\n-0.5%     $47,000    -$2.4K\n-1.7%  $46,400.24     $0.00\n-5%  $44,863.94   +$6.15K\n-10%  $42,502.68  +$15.59K\nGreeks:\nΔ -1.77 BTC · Γ +0.000895 BTC/$\nVega +$55.26/vol pt · Theta -$694.68/day\nID:\n4199818551508832256",
+      "url": "https://t.me/laevitas/607910",
+      "utc": "2026-12-19T08:07:36+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607881",
-      "post_id": 607881,
+      "key": "laevitas/607911",
+      "post_id": 607911,
       "source": "public_html",
-      "text": "BEAR CALL SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 03:10:04 UTC\n🟢\nBUY 0.5 BTC\n·\n46,000 Call · 29 Jan 27\n@ $4,422.64 · IV 64.70%\nBid $4,441.34 · Ask $4,464.71 · below bid\n∆OI: 125.53 → 125.53\n🔴\nSELL 0.5 BTC\n·\n38,000 Call · 29 Jan 27\n@ $10,023.39 · IV 71.17%\nBid $9,934.57 · Ask $10,215.07 · inside spread\n∆OI: 1.8 → 1.8\nCredit:\n$2,800.38 ·\nNotional:\n$46,750.90\nSpot:\n$46,750.90\nMax profit:\n$2.8K ·\nMax loss:\n$1.2K\nExpiry breakeven:\n$43,600.76 (-6.7%)\nExpiry P&L:\nMove        Spot     P&L\nFlat   $46,750.9  -$1.2K\n-1.6%     $46,000  -$1.2K\n-6.7%  $43,600.76   $0.00\n-18.7%     $38,000  +$2.8K\n-20%  $37,400.72  +$2.8K\n-25%  $35,063.18  +$2.8K\nGreeks:\nΔ -0.13 BTC · Γ +8.33e-06 BTC/$\nVega +$11.55/vol pt · Theta -$7.55/day\nID:\n4199250068328910848",
-      "url": "https://t.me/laevitas/607881",
-      "utc": "2026-12-19T03:25:13+00:00"
+      "text": "BEAR CALL SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 07:53:10 UTC\n🔴\nSELL 0.04 BTC\n·\n48,000 Call · 01 Jan 27\n@ $1,838.36 · IV 60.79%\nBid $1,843.09 · Ask $1,866.72 · below bid\n∆OI: 63.68 → 63.68\n🟢\nBUY 0.04 BTC\n·\n50,000 Call · 01 Jan 27\n@ $1,082.22 · IV 60.30%\nBid $1,063.32 · Ask $1,110.58 · inside spread\n∆OI: 80.05 → 80.05\nCredit:\n$30.25 ·\nNotional:\n$3,780.70\nSpot:\n$47,258.70\nMax profit:\n$30.25 ·\nMax loss:\n$49.75\nExpiry breakeven:\n$48,756.14 (+3.2%)\nExpiry P&L:\nMove        Spot      P&L\n+15%  $54,347.51  -$49.75\n+10%  $51,984.57  -$49.75\n+5.8%     $50,000  -$49.75\n+3.2%  $48,756.14    $0.00\n+1.6%     $48,000  +$30.25\nFlat   $47,258.7  +$30.25\nGreeks:\nΔ -0.00553 BTC · Γ -2.39e-07 BTC/$\nVega -$0.13/vol pt · Theta +$0.32/day\nID:\n4199820026863652864",
+      "url": "https://t.me/laevitas/607911",
+      "utc": "2026-12-19T08:08:20+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607882",
-      "post_id": 607882,
+      "key": "laevitas/607912",
+      "post_id": 607912,
       "source": "public_html",
-      "text": "BEAR CALL SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 03:10:49 UTC\n🟢\nBUY 1 BTC\n·\n48,000 Call · 29 Jan 27\n@ $3,418.26 · IV 62.59%\nBid $3,436.96 · Ask $3,460.34 · below bid\n∆OI: 96.52 → 96.52\n🔴\nSELL 1 BTC\n·\n40,000 Call · 29 Jan 27\n@ $8,426.4 · IV 67.96%\nBid $8,323.53 · Ask $8,580.72 · inside spread\n∆OI: 23.09 → 23.09\nCredit:\n$5,008.15 ·\nNotional:\n$93,522.80\nSpot:\n$46,761.40\nMax profit:\n$5.01K ·\nMax loss:\n$2.99K\nExpiry breakeven:\n$45,008.15 (-3.7%)\nExpiry P&L:\nMove        Spot      P&L\n+5%  $49,099.47  -$2.99K\n+2.6%     $48,000  -$2.99K\nFlat   $46,761.4  -$1.75K\n-3.7%  $45,008.15    $0.00\n-14.5%     $40,000  +$5.01K\n-15%  $39,747.19  +$5.01K\nGreeks:\nΔ -0.30 BTC · Γ +1.34e-05 BTC/$\nVega +$17.08/vol pt · Theta -$10.01/day\nID:\n4199251574016937984",
-      "url": "https://t.me/laevitas/607882",
-      "utc": "2026-12-19T03:25:57+00:00"
+      "text": "BEAR CALL SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 07:55:41 UTC\n🔴\nSELL 0.2 BTC\n·\n48,000 Call · 01 Jan 27\n@ $1,817.36 · IV 60.06%\nBid $1,864.57 · Ask $1,911.77 · below bid\n∆OI: 63.68 → 63.68\n🟢\nBUY 0.2 BTC\n·\n50,000 Call · 01 Jan 27\n@ $1,062.09 · IV 59.14%\nBid $1,085.7 · Ask $1,132.9 · below bid\n∆OI: 80.05 → 80.05\nCredit:\n$151.05 ·\nNotional:\n$18,881.68\nSpot:\n$47,204.20\nMax profit:\n$151.05 ·\nMax loss:\n$248.95\nExpiry breakeven:\n$48,755.27 (+3.3%)\nExpiry P&L:\nMove        Spot       P&L\n+15%  $54,284.83  -$248.95\n+10%  $51,924.62  -$248.95\n+5.9%     $50,000  -$248.95\n+3.3%  $48,755.27     $0.00\n+1.7%     $48,000  +$151.05\nFlat   $47,204.2  +$151.05\nGreeks:\nΔ -0.0282 BTC · Γ -1.23e-06 BTC/$\nVega -$0.68/vol pt · Theta +$1.80/day\nID:\n4199825083348791296",
+      "url": "https://t.me/laevitas/607912",
+      "utc": "2026-12-19T08:10:50+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607883",
-      "post_id": 607883,
+      "key": "laevitas/607913",
+      "post_id": 607913,
       "source": "public_html",
-      "text": "BULL CALL SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 03:16:42 UTC\n🔴\nSELL 1.5 BTC\n·\n54,000 Call · 29 Jan 27\n@ $1,435.72 · IV 59.57%\nBid $1,449.75 · Ask $1,473.13 · below bid\n∆OI: 141.11 → 141.11\n🟢\nBUY 1.5 BTC\n·\n46,000 Call · 29 Jan 27\n@ $4,456.8 · IV 64.42%\nBid $4,466.15 · Ask $4,489.54 · below bid\n∆OI: 125.53 → 125.53\nCost:\n$4,531.63 ·\nNotional:\n$140,298.00\nSpot:\n$46,766.00\nMax profit:\n$7.47K ·\nMax loss:\n$4.53K\nExpiry breakeven:\n$49,021.08 (+4.8%)\nExpiry P&L:\nMove        Spot      P&L\n+20%   $56,119.2  +$7.47K\n+15.5%     $54,000  +$7.47K\n+4.8%  $49,021.08    $0.00\nFlat     $46,766  -$3.38K\n-1.6%     $46,000  -$4.53K\n-5%   $44,427.7  -$4.53K\nGreeks:\nΔ +0.46 BTC · Γ +5.32e-06 BTC/$\nVega +$14.79/vol pt · Theta -$16.13/day\nID:\n4199263416818831360",
-      "url": "https://t.me/laevitas/607883",
-      "utc": "2026-12-19T03:31:51+00:00"
+      "text": "COVERED CALL WITH FUTURE\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 08:21:45 UTC\nOption\n🔴\nSELL 25 BTC\n·\n56,000 Call · 29 Jan 27\n@ $1,129.5 · IV 59.21%\nBid $1,134.22 · Ask $1,157.85 · below bid\nHedge\n🟢\nBUY 5.18085 BTC\n·\nBTC-PERPETUAL\n@ $47,351.3\nBid $47,267 · Ask $47,267.5 · above ask\nCredit:\n$28,237.47 ·\nOptions notional:\n$1,181,484.25 ·\nHedge notional:\n$245,320.00\nSpot:\n$47,259.37\nMax profit:\n$73.05K ·\nMax loss:\nunbounded\nExpiry breakeven:\n$41,900.95 (-11.3%), $59,685.58 (+26.3%)\nExpiry P&L:\nMove        Spot       P&L\n+30%  $61,437.18  -$34.72K\n+26.3%  $59,685.58     $0.00\n+18.5%     $56,000  +$73.05K\nFlat  $47,259.37  +$27.76K\n-11.3%  $41,900.95     $0.00\n-15%  $40,170.46   -$8.97K\nGreeks:\nΔ -0.44 BTC · Γ -0.000799 BTC/$\nVega -$1.19K/vol pt · Theta +$857.24/day\nID:\nBLOCK-312105",
+      "url": "https://t.me/laevitas/607913",
+      "utc": "2026-12-19T08:21:54+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607884",
-      "post_id": 607884,
+      "key": "laevitas/607914",
+      "post_id": 607914,
       "source": "public_html",
-      "text": "BEAR PUT SPREAD\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 03:32:06 UTC\n🟢\nBUY 37.5 BTC\n·\n46,500 Put · 21 Dec 26\n@ $567.217 · IV 51.14%\nBid $539.091 · Ask $585.968 · inside spread\n🔴\nSELL 37.5 BTC\n·\n45,000 Put · 21 Dec 26\n@ $192.198 · IV 56.68%\nBid $187.51 · Ask $201.573 · inside spread\nCost:\n$14,063.24 ·\nNotional:\n$3,515,809.50\nSpot:\n$46,877.46\nTrade insight\nBought 46,500 put at typical vol (24th pct); Sold 45,000 put at low vol (18th pct) vs 30d comparable options.\nMax profit:\n$42.19K ·\nMax loss:\n$14.06K\nExpiry breakeven:\n$46,124.98 (-1.6%)\nExpiry P&L:\nMove        Spot       P&L\nFlat  $46,877.46  -$14.06K\n-0.8%     $46,500  -$14.06K\n-1.6%  $46,124.98     $0.00\n-4%     $45,000  +$42.19K\n-5%  $44,533.59  +$42.19K\n-10%  $42,189.71  +$42.19K\nGreeks:\nΔ -9.05 BTC · Γ +0.00325 BTC/$\nVega +$184.89/vol pt · Theta -$1.73K/day\nID:\nBLOCK-312097",
-      "url": "https://t.me/laevitas/607884",
-      "utc": "2026-12-19T03:32:15+00:00"
+      "text": "SHORT CALL\nOKX · ETH · BLOCK TRADE\n19 Dec 2026 08:13:05 UTC\n🔴\nSELL 49.5 ETH\n·\n1,575 Call · 22 Dec 26\n@ $39.8518 · IV 59.69%\nBid $35.5819 · Ask $36.3727 · above ask\n∆OI: 503.2 → 503.2\nCredit:\n$1,972.66 ·\nNotional:\n$78,280.29\nSpot:\n$1,581.42\nMax profit:\n$1.97K ·\nMax loss:\nunbounded\nExpiry breakeven:\n$1,614.85 (+2.1%)\nExpiry P&L:\nMove       Spot      P&L\n+5%  $1,660.49  -$2.26K\n+2.1%  $1,614.85    $0.00\nFlat  $1,581.42  +$1.65K\n-0.4%     $1,575  +$1.97K\n-5%  $1,502.35  +$1.97K\nGreeks:\nΔ -26.77 ETH · Γ -0.23 ETH/$\nVega -$28.12/vol pt · Theta +$280.63/day\nID:\n4199860135684190208",
+      "url": "https://t.me/laevitas/607914",
+      "utc": "2026-12-19T08:28:15+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607885",
-      "post_id": 607885,
+      "key": "laevitas/607915",
+      "post_id": 607915,
       "source": "public_html",
-      "text": "BUY CALL\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 04:39:45 UTC\n🟢\nBUY 150 BTC\n·\n55,000 Call · 25 Dec 26\n@ $131.451 · IV 78.19%\nBid $112.672 · Ask $136.146 · inside spread\nCost:\n$19,717.68 ·\nNotional:\n$7,042,029.00\nSpot:\n$46,946.86\nMax profit:\nunbounded ·\nMax loss:\n$19.72K\nExpiry breakeven:\n$55,131.45 (+17.4%)\nExpiry P&L:\nMove        Spot        P&L\n+25%  $58,683.57  +$532.82K\n+20%  $56,336.23  +$180.72K\n+17.4%  $55,131.45      $0.00\n+17.2%     $55,000   -$19.72K\nFlat  $46,946.86   -$19.72K\nGreeks:\nΔ +9.82 BTC · Γ +0.00402 BTC/$\nVega +$1.16K/vol pt · Theta -$7.41K/day\nID:\nBLOCK-312098",
-      "url": "https://t.me/laevitas/607885",
-      "utc": "2026-12-19T04:39:55+00:00"
+      "text": "BUY CALL\nDeribit · ETH · TRADE\n19 Dec 2026 09:03:44 UTC\n🟢\nBUY 480 ETH\n·\n1,700 Call · 29 Jan 27\n@ $83.0711 · IV 63.68%\nBid $82.2875 · Ask $83.0711 · at ask\nCost:\n$39,874.15 ·\nNotional:\n$752,342.40\nSpot:\n$1,567.38\nMax profit:\nunbounded ·\nMax loss:\n$39.87K\nExpiry breakeven:\n$1,783.07 (+13.8%)\nExpiry P&L:\nMove       Spot       P&L\n+20%  $1,880.86  +$46.94K\n+15%  $1,802.49   +$9.32K\n+13.8%  $1,783.07     $0.00\n+8.5%     $1,700  -$39.87K\nFlat  $1,567.38  -$39.87K\nGreeks:\nΔ +188.16 ETH · Γ +0.55 ETH/$\nVega +$968.32/vol pt · Theta -$752.80/day\nID:\nETH-325471559",
+      "url": "https://t.me/laevitas/607915",
+      "utc": "2026-12-19T09:03:47+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607886",
-      "post_id": 607886,
+      "key": "laevitas/607916",
+      "post_id": 607916,
       "source": "public_html",
-      "text": "BUY CALL\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 04:42:33 UTC\n🟢\nBUY 25 BTC\n·\n55,000 Call · 25 Dec 26\n@ $150.289 · IV 80.41%\nBid $126.806 · Ask $145.592 · above ask\nCost:\n$3,757.22 ·\nNotional:\n$1,174,130.25\nSpot:\n$46,965.21\nMax profit:\nunbounded ·\nMax loss:\n$3.76K\nExpiry breakeven:\n$55,150.29 (+17.4%)\nExpiry P&L:\nMove        Spot       P&L\n+25%  $58,706.51  +$88.91K\n+20%  $56,358.25   +$30.2K\n+17.4%  $55,150.29     $0.00\n+17.1%     $55,000   -$3.76K\nFlat  $46,965.21   -$3.76K\nGreeks:\nΔ +1.80 BTC · Γ +0.000699 BTC/$\nVega +$208.45/vol pt · Theta -$1.37K/day\nID:\nBLOCK-312100",
-      "url": "https://t.me/laevitas/607886",
-      "utc": "2026-12-19T04:42:42+00:00"
+      "text": "BUY CALL\nDeribit · ETH · TRADE\n19 Dec 2026 09:03:44 UTC\n🟢\nBUY 470 ETH\n·\n1,600 Call · 29 Jan 27\n@ $122.256 · IV 64.88%\nBid $119.905 · Ask $122.256 · at ask\nCost:\n$57,460.15 ·\nNotional:\n$736,668.60\nSpot:\n$1,567.38\nMax profit:\nunbounded ·\nMax loss:\n$57.46K\nExpiry breakeven:\n$1,722.26 (+9.9%)\nExpiry P&L:\nMove       Spot       P&L\n+15%  $1,802.49  +$37.71K\n+10%  $1,724.12  +$875.31\n+9.9%  $1,722.26     $0.00\n+2.1%     $1,600  -$57.46K\nFlat  $1,567.38  -$57.46K\nGreeks:\nΔ +237.60 ETH · Γ +0.55 ETH/$\nVega +$984.35/vol pt · Theta -$779.68/day\nID:\nETH-325471557",
+      "url": "https://t.me/laevitas/607916",
+      "utc": "2026-12-19T09:03:48+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607887",
-      "post_id": 607887,
+      "key": "laevitas/607917",
+      "post_id": 607917,
       "source": "public_html",
-      "text": "BUY CALL\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 04:42:33 UTC\n🟢\nBUY 25 BTC\n·\n55,000 Call · 25 Dec 26\n@ $150.289 · IV 80.41%\nBid $126.806 · Ask $145.592 · above ask\nCost:\n$3,757.22 ·\nNotional:\n$1,174,130.25\nSpot:\n$46,965.21\nMax profit:\nunbounded ·\nMax loss:\n$3.76K\nExpiry breakeven:\n$55,150.29 (+17.4%)\nExpiry P&L:\nMove        Spot       P&L\n+25%  $58,706.51  +$88.91K\n+20%  $56,358.25   +$30.2K\n+17.4%  $55,150.29     $0.00\n+17.1%     $55,000   -$3.76K\nFlat  $46,965.21   -$3.76K\nGreeks:\nΔ +1.80 BTC · Γ +0.000699 BTC/$\nVega +$208.45/vol pt · Theta -$1.37K/day\nID:\nBLOCK-312099",
-      "url": "https://t.me/laevitas/607887",
-      "utc": "2026-12-19T04:42:43+00:00"
+      "text": "SELL CALL\nDeribit · ETH · TRADE\n19 Dec 2026 09:08:10 UTC\n🔴\nSELL 500 ETH\n·\n1,600 Call · 29 Jan 27\n@ $121.23 · IV 65.15%\nBid $121.23 · Ask $122.012 · at bid\nCredit:\n$60,615.07 ·\nNotional:\n$782,130.00\nSpot:\n$1,564.26\nMax profit:\n$60.62K ·\nMax loss:\nunbounded\nExpiry breakeven:\n$1,721.23 (+10%)\nExpiry P&L:\nMove       Spot       P&L\n+20%  $1,877.11  -$77.94K\n+15%   $1,798.9  -$38.83K\n+10%  $1,721.23     $0.00\n+2.3%     $1,600  +$60.62K\nFlat  $1,564.26  +$60.62K\nGreeks:\nΔ -251.12 ETH · Γ -0.58 ETH/$\nVega -$1.05K/vol pt · Theta +$831.34/day\nID:\nETH-325472024",
+      "url": "https://t.me/laevitas/607917",
+      "utc": "2026-12-19T09:08:12+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607888",
-      "post_id": 607888,
+      "key": "laevitas/607918",
+      "post_id": 607918,
       "source": "public_html",
-      "text": "BUY CALL\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 04:43:18 UTC\n🟢\nBUY 150 BTC\n·\n55,000 Call · 25 Dec 26\n@ $154.957 · IV 81.04%\nBid $126.783 · Ask $145.566 · above ask\nCost:\n$23,243.56 ·\nNotional:\n$7,043,503.50\nSpot:\n$46,956.69\nMax profit:\nunbounded ·\nMax loss:\n$23.24K\nExpiry breakeven:\n$55,154.96 (+17.5%)\nExpiry P&L:\nMove        Spot        P&L\n+25%  $58,695.86  +$531.14K\n+20%  $56,348.03  +$178.96K\n+17.5%  $55,154.96      $0.00\n+17.1%     $55,000   -$23.24K\nFlat  $46,956.69   -$23.24K\nGreeks:\nΔ +10.99 BTC · Γ +0.00423 BTC/$\nVega +$1.27K/vol pt · Theta -$8.38K/day\nID:\nBLOCK-312101",
-      "url": "https://t.me/laevitas/607888",
-      "utc": "2026-12-19T04:43:27+00:00"
+      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 09:27:07 UTC\n🟢\nBUY 0.6 BTC\n·\n50,000 Put · 01 Jan 27\n@ $3,987.04 · IV 60.79%\nBid $3,921.29 · Ask $3,968.26 · above ask\n∆OI: 24.28 → 24.28\nCost:\n$2,392.22 ·\nNotional:\n$28,176.96\nSpot:\n$46,961.60\nMax profit:\n$27.61K ·\nMax loss:\n$2.39K\nExpiry breakeven:\n$46,012.96 (-2%)\nExpiry P&L:\nMove        Spot       P&L\n+10%  $51,657.76   -$2.39K\n+6.5%     $50,000   -$2.39K\nFlat   $46,961.6  -$569.18\n-2%  $46,012.96     $0.00\n-5%  $44,613.52  +$839.66\nGreeks:\nΔ -0.41 BTC · Γ +3.95e-05 BTC/$\nVega +$18.77/vol pt · Theta -$44.08/day\nID:\n4200009188296339456",
+      "url": "https://t.me/laevitas/607918",
+      "utc": "2026-12-19T09:42:17+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607889",
-      "post_id": 607889,
+      "key": "laevitas/607919",
+      "post_id": 607919,
       "source": "public_html",
-      "text": "SELL CALL\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 05:00:34 UTC\n🔴\nSELL 50 BTC\n·\n62,000 Call · 29 Jan 27\n@ $477.609 · IV 62.36%\nBid $468.244 · Ask $515.069 · inside spread\nCredit:\n$23,880.45 ·\nNotional:\n$2,341,220.50\nSpot:\n$46,824.41\nMax profit:\n$23.88K ·\nMax loss:\nunbounded\nExpiry breakeven:\n$62,477.61 (+33.4%)\nExpiry P&L:\nMove        Spot        P&L\n+40%  $65,554.17  -$153.83K\n+35%  $63,212.95   -$36.77K\n+33.4%  $62,477.61      $0.00\n+32.4%     $62,000   +$23.88K\nFlat  $46,824.41   +$23.88K\nGreeks:\nΔ -5.41 BTC · Γ -0.000948 BTC/$\nVega -$1.46K/vol pt · Theta +$1.11K/day\nID:\nBLOCK-312102",
-      "url": "https://t.me/laevitas/607889",
-      "utc": "2026-12-19T05:00:44+00:00"
+      "text": "SHORT CALL\nOKX · ETH · BLOCK TRADE\n19 Dec 2026 09:32:46 UTC\n🔴\nSELL 3.2 ETH\n·\n1,560 Call · 21 Dec 26\n@ $28.9727 · IV 55.42%\nBid $27.4066 · Ask $28.9727 · at ask\n∆OI: 232.9 → 232.9\nCredit:\n$92.71 ·\nNotional:\n$5,011.49\nSpot:\n$1,566.09\nMax profit:\n$92.71 ·\nMax loss:\nunbounded\nExpiry breakeven:\n$1,588.97 (+1.5%)\nExpiry P&L:\nMove       Spot       P&L\n+5%  $1,644.39  -$177.35\n+1.5%  $1,588.97     $0.00\nFlat  $1,566.09   +$73.22\n-0.4%     $1,560   +$92.71\n-5%  $1,487.79   +$92.71\nGreeks:\nΔ -1.75 ETH · Γ -0.0201 ETH/$\nVega -$1.45/vol pt · Theta +$20.70/day\nID:\n4200020554356862976",
+      "url": "https://t.me/laevitas/607919",
+      "utc": "2026-12-19T09:47:56+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607890",
-      "post_id": 607890,
+      "key": "laevitas/607920",
+      "post_id": 607920,
       "source": "public_html",
-      "text": "SELL CALL\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 05:00:37 UTC\n🔴\nSELL 25 BTC\n·\n62,000 Call · 29 Jan 27\n@ $477.53 · IV 62.39%\nBid $468.167 · Ask $514.983 · inside spread\nCredit:\n$11,938.25 ·\nNotional:\n$1,170,416.75\nSpot:\n$46,816.67\nMax profit:\n$11.94K ·\nMax loss:\nunbounded\nExpiry breakeven:\n$62,477.53 (+33.5%)\nExpiry P&L:\nMove        Spot       P&L\n+40%  $65,543.34  -$76.65K\n+35%   $63,202.5  -$18.12K\n+33.5%  $62,477.53     $0.00\n+32.4%     $62,000  +$11.94K\nFlat  $46,816.67  +$11.94K\nGreeks:\nΔ -2.70 BTC · Γ -0.000474 BTC/$\nVega -$729.63/vol pt · Theta +$553.46/day\nID:\nBLOCK-312103",
-      "url": "https://t.me/laevitas/607890",
-      "utc": "2026-12-19T05:00:45+00:00"
+      "text": "SHORT CALL\nOKX · ETH · BLOCK TRADE\n19 Dec 2026 09:32:52 UTC\n🔴\nSELL 3.2 ETH\n·\n1,560 Call · 21 Dec 26\n@ $29.1341 · IV 55.30%\nBid $27.4111 · Ask $28.9775 · above ask\n∆OI: 232.9 → 232.9\nCredit:\n$93.23 ·\nNotional:\n$5,012.32\nSpot:\n$1,566.35\nMax profit:\n$93.23 ·\nMax loss:\nunbounded\nExpiry breakeven:\n$1,589.13 (+1.5%)\nExpiry P&L:\nMove       Spot       P&L\n+5%  $1,644.67  -$177.71\n+1.5%  $1,589.13     $0.00\nFlat  $1,566.35   +$72.91\n-0.4%     $1,560   +$93.23\n-5%  $1,488.03   +$93.23\nGreeks:\nΔ -1.75 ETH · Γ -0.0201 ETH/$\nVega -$1.45/vol pt · Theta +$20.65/day\nID:\n4200020758736908288",
+      "url": "https://t.me/laevitas/607920",
+      "utc": "2026-12-19T09:48:02+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607891",
-      "post_id": 607891,
+      "key": "laevitas/607921",
+      "post_id": 607921,
       "source": "public_html",
-      "text": "SELL CALL\nDeribit · BTC · BLOCK TRADE · PARADIGM\n19 Dec 2026 05:03:51 UTC\n🔴\nSELL 25 BTC\n·\n63,000 Call · 29 Jan 27\n@ $417.044 · IV 62.59%\nBid $421.73 · Ask $445.159 · below bid\nCredit:\n$10,426.10 ·\nNotional:\n$1,171,472.00\nSpot:\n$46,858.88\nMax profit:\n$10.43K ·\nMax loss:\nunbounded\nExpiry breakeven:\n$63,417.04 (+35.3%)\nExpiry P&L:\nMove        Spot        P&L\n+45%  $67,945.38  -$113.21K\n+40%  $65,602.43   -$54.63K\n+35.3%  $63,417.04      $0.00\n+34.4%     $63,000   +$10.43K\nFlat  $46,858.88   +$10.43K\nGreeks:\nΔ -2.40 BTC · Γ -0.000433 BTC/$\nVega -$670.45/vol pt · Theta +$510.22/day\nID:\nBLOCK-312104",
-      "url": "https://t.me/laevitas/607891",
-      "utc": "2026-12-19T05:04:00+00:00"
+      "text": "SHORT CALL\nOKX · ETH · BLOCK TRADE\n19 Dec 2026 09:33:04 UTC\n🔴\nSELL 4 ETH\n·\n1,560 Call · 20 Dec 26\n@ $21.1475 · IV 56.28%\nBid $20.3642 · Ask $21.1475 · at ask\n∆OI: 218.6 → 218.6\nCredit:\n$84.59 ·\nNotional:\n$6,265.92\nSpot:\n$1,566.48\nMax profit:\n$84.59 ·\nMax loss:\nunbounded\nExpiry breakeven:\n$1,581.15 (+0.9%)\nExpiry P&L:\nMove       Spot       P&L\n+5%   $1,644.8  -$254.63\n+0.9%  $1,581.15     $0.00\nFlat  $1,566.48   +$58.67\n-0.4%     $1,560   +$84.59\n-5%  $1,488.16   +$84.59\nGreeks:\nΔ -2.25 ETH · Γ -0.0353 ETH/$\nVega -$1.25/vol pt · Theta +$37.58/day\nID:\n4200021170147799040",
+      "url": "https://t.me/laevitas/607921",
+      "utc": "2026-12-19T09:48:14+00:00"
     },
     {
       "channel": "laevitas",
       "has_media": true,
       "has_verified_timestamp": true,
-      "key": "laevitas/607892",
-      "post_id": 607892,
+      "key": "laevitas/607922",
+      "post_id": 607922,
       "source": "public_html",
-      "text": "LONG PUT\nOKX · ETH · BLOCK TRADE\n19 Dec 2026 05:08:47 UTC\n🟢\nBUY 2.3 ETH\n·\n1,450 Put · 20 Dec 26\n@ $1.71145 · IV 80.08%\nBid $1.40027 · Ask $1.55586 · above ask\n∆OI: 850.2 → 850.2\nCost:\n$3.94 ·\nNotional:\n$3,578.48\nSpot:\n$1,555.86\nMax profit:\n$3.33K ·\nMax loss:\n$3.94\nExpiry breakeven:\n$1,448.29 (-6.9%)\nExpiry P&L:\nMove       Spot       P&L\nFlat  $1,555.86    -$3.94\n-6.8%     $1,450    -$3.94\n-6.9%  $1,448.29     $0.00\n-10%  $1,400.27  +$110.43\n-15%  $1,322.48  +$289.36\nGreeks:\nΔ -0.12 ETH · Γ +0.00363 ETH/$\nVega +$0.22/vol pt · Theta -$7.72/day\nID:\n4199489082755624960",
-      "url": "https://t.me/laevitas/607892",
-      "utc": "2026-12-19T05:23:57+00:00"
+      "text": "CALL CALENDAR\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 10:05:26 UTC\n🔴\nSELL 15 BTC\n·\n47,500 Call · 20 Dec 26\n@ $267.896 · IV 50.64%\nBid $234.996 · Ask $281.996 · inside spread\n🟢\nBUY 15 BTC\n·\n47,500 Call · 21 Dec 26\n@ $493.492 · IV 52.45%\nBid $469.993 · Ask $493.492 · at ask\nCost:\n$3,383.95 ·\nNotional:\n$1,409,978.10\nSpot:\n$46,999.27\nPayoff limits:\nmodel-dependent\nFirst-expiry P&L:\nMove        Spot      P&L\n+10%   $51,699.2  -$3.38K\n+5%  $49,349.23  -$2.64K\n+1.1%     $47,500  +$4.42K\nFlat  $46,999.27  +$1.19K\nGreeks:\nΔ +0.82 BTC · Γ -0.00139 BTC/$\nVega +$67.30/vol pt · Theta +$894.37/day\nID:\nBLOCK-312106",
+      "url": "https://t.me/laevitas/607922",
+      "utc": "2026-12-19T10:05:37+00:00"
+    },
+    {
+      "channel": "laevitas",
+      "has_media": true,
+      "has_verified_timestamp": true,
+      "key": "laevitas/607923",
+      "post_id": 607923,
+      "source": "public_html",
+      "text": "BEAR DIAGONAL SPREAD (Puts)\nDeribit · BTC · BLOCK TRADE\n19 Dec 2026 10:06:12 UTC\n🔴\nSELL 12.5 BTC\n·\n46,500 Put · 20 Dec 26\n@ $277.19 · IV 51.45%\nBid $258.397 · Ask $305.378 · inside spread\n🟢\nBUY 12.5 BTC\n·\n46,000 Put · 21 Dec 26\n@ $366.466 · IV 56.58%\nBid $328.88 · Ask $375.862 · inside spread\nCost:\n$1,115.95 ·\nNotional:\n$1,174,551.13\nSpot:\n$46,981.28\nPayoff limits:\nmodel-dependent\nFirst-expiry P&L:\nMove        Spot       P&L\nFlat  $46,981.28   +$1.29K\n-1%     $46,500   +$3.04K\n-2.1%     $46,000  -$572.69\n-5%  $44,632.22   -$6.02K\n-10%  $42,283.15   -$7.36K\nGreeks:\nΔ +0.55 BTC · Γ -0.00154 BTC/$\nVega +$39.35/vol pt · Theta +$859.37/day\nID:\nBLOCK-312107",
+      "url": "https://t.me/laevitas/607923",
+      "utc": "2026-12-19T10:06:20+00:00"
+    },
+    {
+      "channel": "laevitas",
+      "has_media": true,
+      "has_verified_timestamp": true,
+      "key": "laevitas/607924",
+      "post_id": 607924,
+      "source": "public_html",
+      "text": "BEAR PUT SPREAD\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 09:54:16 UTC\n🔴\nSELL 0.1 BTC\n·\n42,000 Put · 25 Jun 27\n@ $5,195.2 · IV 61.81%\nBid $5,171.69 · Ask $5,218.71 · inside spread\n∆OI: 30.77 → 30.77\n🟢\nBUY 0.1 BTC\n·\n45,000 Put · 25 Jun 27\n@ $6,488.13 · IV 60.55%\nBid $6,417.6 · Ask $6,488.13 · at ask\n∆OI: 89.66 → 89.66\nCost:\n$129.29 ·\nNotional:\n$9,403.08\nSpot:\n$47,015.40\nMax profit:\n$170.71 ·\nMax loss:\n$129.29\nExpiry breakeven:\n$43,707.08 (-7%)\nExpiry P&L:\nMove        Spot       P&L\nFlat   $47,015.4  -$129.29\n-4.3%     $45,000  -$129.29\n-7%  $43,707.08     $0.00\n-10.7%     $42,000  +$170.71\n-15%  $39,963.09  +$170.71\n-20%  $37,612.32  +$170.71\nGreeks:\nΔ -0.00582 BTC · Γ +1.49e-07 BTC/$\nVega +$0.78/vol pt · Theta -$0.08/day\nID:\n4200063839607689216",
+      "url": "https://t.me/laevitas/607924",
+      "utc": "2026-12-19T10:09:26+00:00"
+    },
+    {
+      "channel": "laevitas",
+      "has_media": true,
+      "has_verified_timestamp": true,
+      "key": "laevitas/607925",
+      "post_id": 607925,
+      "source": "public_html",
+      "text": "LONG PUT\nOKX · ETH · BLOCK TRADE\n19 Dec 2026 10:24:00 UTC\n🟢\nBUY 1 ETH\n·\n1,400 Put · 20 Dec 26\n@ $1 · IV 123.05%\nBid $0.2 · Ask $1.2 · inside spread\n∆OI: 8 → 8\nCost:\n$1.00 ·\nNotional:\n$1,561.21\nSpot:\n$1,561.21\nMax profit:\n$1.4K ·\nMax loss:\n$1.00\nExpiry breakeven:\n$1,399.00 (-10.4%)\nExpiry P&L:\nMove       Spot       P&L\nFlat  $1,561.21    -$1.00\n-10.3%     $1,400    -$1.00\n-10.4%     $1,399     $0.00\n-15%  $1,327.03   +$71.97\n-20%  $1,248.97  +$150.03\nGreeks:\nΔ -0.0348 ETH · Γ +0.000807 ETH/$\nVega +$0.06/vol pt · Theta -$4.08/day\nID:\n4200123691788906496",
+      "url": "https://t.me/laevitas/607925",
+      "utc": "2026-12-19T10:39:10+00:00"
     }
   ],
   "note": "No new posts is not a data outage. Cross-check data/recent.json to recover trades missed by delayed analyst polls. A green workflow does not prove a fresh source.",
-  "recent_48h_count": 765,
+  "recent_48h_count": 686,
   "recent_48h_path": "data/recent.json",
   "source_freshness_confirmed": true
 }
