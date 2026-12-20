@@ -1,9 +1,9 @@
 {
-  "archive_45d_count": 13689,
+  "archive_45d_count": 13678,
   "baseline_only": false,
   "channels": {
     "greekslivenews2": {
-      "age_minutes": 1666.9,
+      "age_minutes": 1839.2,
       "latest_url": "https://t.me/greekslivenews2/22222",
       "latest_utc": "2026-12-18T18:48:52+00:00",
       "methods": {
@@ -25,9 +25,9 @@
       "state": "reachable_but_freshness_not_established"
     },
     "laevitas": {
-      "age_minutes": 94.2,
-      "latest_url": "https://t.me/laevitas/607979",
-      "latest_utc": "2026-12-19T21:01:31+00:00",
+      "age_minutes": 84.8,
+      "latest_url": "https://t.me/laevitas/607980",
+      "latest_utc": "2026-12-20T00:03:20+00:00",
       "methods": {
         "public_html": {
           "ok": true,
@@ -47,24 +47,24 @@
       "state": "recent_post_verified"
     }
   },
-  "checked_at_utc": "2026-12-19T22:35:43.019913+00:00",
+  "checked_at_utc": "2026-12-20T01:28:05.049896+00:00",
   "data_source": "public Telegram pages and RSSHub; NOT official Greeks.live Data Lab",
   "new_post_count": 1,
   "new_posts": [
     {
       "channel": "laevitas",
-      "has_media": true,
+      "has_media": false,
       "has_verified_timestamp": true,
-      "key": "laevitas/607979",
-      "post_id": 607979,
+      "key": "laevitas/607980",
+      "post_id": 607980,
       "source": "public_html",
-      "text": "LONG PUT\nOKX · BTC · BLOCK TRADE\n19 Dec 2026 20:46:21 UTC\n🟢\nBUY 32.3 BTC\n·\n46,750 Put · 21 Dec 26\n@ $587.504 · IV 59.57%\nBid $587.504 · Ask $611.004 · at bid\n∆OI: 38.63 → 38.63\nCost:\n$18,976.37 ·\nNotional:\n$1,518,109.69\nSpot:\n$47,000.30\nMax profit:\n$1.49M ·\nMax loss:\n$18.98K\nExpiry breakeven:\n$46,162.50 (-1.8%)\nExpiry P&L:\nMove        Spot        P&L\nFlat   $47,000.3   -$18.98K\n-0.5%     $46,750   -$18.98K\n-1.8%   $46,162.5      $0.00\n-5%  $44,650.29   +$48.84K\n-10%  $42,300.27  +$124.75K\nGreeks:\nΔ -14.09 BTC · Γ +0.00716 BTC/$\nVega +$379.16/vol pt · Theta -$7.69K/day\nID:\n4201376648505307136",
-      "url": "https://t.me/laevitas/607979",
-      "utc": "2026-12-19T21:01:31+00:00"
+      "text": "📦\nBLOCK FLOW — last 8h (16:00–00:00 UTC)\n────────────────────────\n💰\n$33M notional | 161 blocks | $1.3M premium\nvs prior 8h: -74% · vs 7d avg: -87%\n────────────────────────\n🏛\nBy venue\nDeribit   $17M  50%\nDerive    $14M  44%\nOKX      $1.9M   6%\nBybit    $156K  <1%\nParadex  $3.2K  <1%\n────────────────────────\n🤝\nBy provider\nVenue-native  $18M  55%\nParadigm      $15M  45%  (Deribit $15M · Paradex $3.2K)\n────────────────────────\n🪙\nBy currency\nBTC $24M 74% · ETH $7.9M 24% · US500 $340K 1% · HYPE $176K 1% · other $265K\n────────────────────────\n🧩\nTop structures: Hedged options strategy $14M · Put $9.8M · Diagonal spread (calls) $2.5M\n🐋\nLargest: BTC 29JAN27 49k/54k hedged options strategy — $4.7M (Paradigm · Deribit)\n🧭\nView: Bearish 74% · Bullish 26% · Short vol <1% · Long vol <1% · (rolls/other $16M)\n────────────────────────\n📊\nOptions Flows →\nhttps://v3.laevitas.ch/crypto/options-flows?window=24h\n#blockflow",
+      "url": "https://t.me/laevitas/607980",
+      "utc": "2026-12-20T00:03:20+00:00"
     }
   ],
   "note": "No new posts is not a data outage. Cross-check data/recent.json to recover trades missed by delayed analyst polls. A green workflow does not prove a fresh source.",
-  "recent_48h_count": 554,
+  "recent_48h_count": 509,
   "recent_48h_path": "data/recent.json",
   "source_freshness_confirmed": true
 }
